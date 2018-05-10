@@ -3,3 +3,5 @@
 - Get all tags (actually a subset, e.g. JNCC Category, with description and record count)
 - Full text search (over Title, Description)
 - Filter by tag(s?) AND full text search
+- Filter by fields, e.g. dataset only, OGL only
+- Order by - relevance, date, title?

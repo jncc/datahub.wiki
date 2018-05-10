@@ -12,6 +12,7 @@
 - High profile products like Octopus Deploy moved away from Raven.
 - However the Raven company  / team still appears to be expanding.
 - Raven has a recent significant upgrade (version 4; Topcat is on 3.5) which appears to address some of the usability issues and makes it cross-platform.
+- Raven has a new "ETL" feature which is built essentially for exactly what we want to do. https://ravendb.net/docs/article-page/4.0/csharp/server/ongoing-tasks/etl/basics#why-use-etl
 
 ### 2. Use SQL Server
 - High adoption and understanding within JNCC - solving by far the biggest problem with Raven or other “nonstandard” DB. On the other hand there's no plans for manual interaction or csv imports etc if we're pushing data via Topcat, so it is not as big of a win.

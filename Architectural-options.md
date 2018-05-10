@@ -14,10 +14,12 @@
 - Raven has a recent significant upgrade (version 4; Topcat is on 3.5) which appears to address some of the usability issues and makes it cross-platform.
 
 ### 2. Use SQL Server
-- High adoption and understanding within JNCC - solving by far the biggest problem with Raven or other “nonstandard” DB.
+- High adoption and understanding within JNCC - solving by far the biggest problem with Raven or other “nonstandard” DB. On the other hand there's no plans for manual interaction or csv imports etc if we're pushing data via Topcat, so it is not as big of a win.
 - Many types of queries easier to write than in NOSQL databases.
 - We can use LINQ, fast development
-- How to do Search?
+- How to do Search? - probably need another app sitting on top of it to do lucene indexing
+- Need to pay if over 10GB - how big will the datahub be?
+- IT will support it
 
 ### 3. Use another DocumentDB
 - We haven’t used much new technology in the last year or so

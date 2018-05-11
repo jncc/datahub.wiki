@@ -1,3 +1,4 @@
+Completely read-only (apart from data coming in)
 
 - Get single record
 - Get all tags (actually a subset, e.g. JNCC Category, with description and record count)

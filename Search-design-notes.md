@@ -1,6 +1,5 @@
-
-Scenarios (writing)
--------------------
+Writing
+--------
 
 The client needs to own the ID of a **search document** (an index entry). It will essentially be the Datahub asset ID or the Umbraco Website page ID.
 
@@ -29,3 +28,12 @@ The only way to write to the Search service will be to post a message to an SQS 
 
 
 Batching can be done just by using a loop.
+
+Datahub
+-------
+The Datahub records will be written by the Topcat robot.
+
+We need to:
+Delete all the "child" entries from the index (ES delete by query, where parent_id = assetId) 
+... more
+
